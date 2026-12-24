@@ -3,7 +3,7 @@
 
 This project presents a comprehensive Sales Dashboard built in Microsoft Power BI to track sales, profit, quantity, regional performance, and monthly trends.
 
-Super Data Sales Dashboard
+## Super Data Sales Dashboard
 📌 Project Overview
 
 The Super Data Sales Dashboard is an interactive Business Intelligence solution developed using Microsoft Power BI to analyze sales performance, profitability, customer behavior, product performance, and regional trends. This dashboard transforms raw sales data into meaningful business insights through dynamic visualizations, enabling data-driven decision-making.
@@ -13,7 +13,7 @@ The dashboard provides a complete overview of key business metrics such as Total
 
 
 
-🚀 Dashboard Features
+## 🚀 Dashboard Features
 📊 Executive KPI Overview
 
 The dashboard presents high-level business KPIs including:
@@ -27,7 +27,7 @@ These KPI cards provide a quick snapshot of overall business performance.
 
 
 
-📈 Sales & Profit Trend Analysis
+## 📈 Sales & Profit Trend Analysis
 
 Monitor monthly business performance with interactive line charts that display:
 
@@ -40,7 +40,7 @@ This helps identify sales patterns, peak seasons, and business growth over time.
 
 
 
-🛍 Category Performance Analysis
+## 🛍 Category Performance Analysis
 
 Analyze sales across different product categories including:
 
@@ -52,7 +52,7 @@ The donut chart highlights each category's contribution to total revenue, making
 
 
 
-📦 Shipping Mode Analysis
+## 📦 Shipping Mode Analysis
 
 Evaluate sales generated through different shipping methods:
 
@@ -65,7 +65,7 @@ This visualization helps understand customer shipping preferences and logistics 
 
 
 
-🪑 Sub-Category Analysis
+## 🪑 Sub-Category Analysis
 
 Compare sales across major product sub-categories such as:
 
@@ -77,7 +77,7 @@ This assists in identifying high-demand products and inventory planning.
 
 
 
-🌍 Regional Performance Dashboard
+## 🌍 Regional Performance Dashboard
 
 Analyze business performance across four regions:
 
@@ -95,7 +95,7 @@ allowing stakeholders to identify high-performing and underperforming regions.
 
 
 
-🗺 Geographic Sales Visualization
+## 🗺 Geographic Sales Visualization
 
 Interactive map visualization displays profit distribution across different cities and locations.
 
@@ -103,7 +103,7 @@ Users can explore geographic sales performance to identify profitable markets an
 
 
 
-📅 Time Series Sales Analysis
+## 📅 Time Series Sales Analysis
 
 Track sales performance over:
 
@@ -116,7 +116,7 @@ This enables detailed time-based analysis for forecasting and trend identificati
 
 
 
-👥 Customer Analysis
+## 👥 Customer Analysis
 
 Understand customer purchasing behavior through:
 
@@ -128,7 +128,7 @@ This helps identify valuable customers and supports customer retention strategie
 
 
 
-📦 Product Performance
+## 📦 Product Performance
 
 Analyze product-level performance using:
 
@@ -141,7 +141,7 @@ These insights assist in inventory management and product optimization.
 
 
 
-🎯 Segment Analysis
+## 🎯 Segment Analysis
 
 Compare sales and profit across customer segments:
 
@@ -153,7 +153,7 @@ This helps evaluate which customer segment contributes the most to overall busin
 
 
 
-🎛 Interactive Filters
+## 🎛 Interactive Filters
 
 The dashboard includes dynamic filters that allow users to analyze data by:
 Region
@@ -166,7 +166,7 @@ Interactive slicers make exploration fast and user-friendly.
 
 
 
-🛠 Tools & Technologies
+## 🛠 Tools & Technologies
 Power BI Desktop
 Power Query
 DAX (Data Analysis Expressions)
@@ -183,7 +183,7 @@ Slicers & Filters
 
 
 
-📊 Key Business Insights
+## 📊 Key Business Insights
 Monitored overall business performance through interactive KPI dashboards.
 Compared monthly sales and profit trends to identify business growth patterns.
 Evaluated product category and sub-category performance.
@@ -195,7 +195,7 @@ Enabled interactive filtering for detailed business exploration.
 
 
 
-🎯 Business Value
+## 🎯 Business Value
 
 This dashboard enables organizations to:
 
